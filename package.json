@@ -1,0 +1,29 @@
+{
+  "name": "plataforma-de-orientaci-n-y-peticiones-ciudadanas",
+  "version": "1.0.0",
+  "description": "5",
+  "main": "server.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LilianaFigueroa/Plataforma-de-orientaci-n-y-peticiones-ciudadanas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/LilianaFigueroa/Plataforma-de-orientaci-n-y-peticiones-ciudadanas/issues"
+  },
+  "homepage": "https://github.com/LilianaFigueroa/Plataforma-de-orientaci-n-y-peticiones-ciudadanas#readme",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
